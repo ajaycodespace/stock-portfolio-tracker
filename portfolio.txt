@@ -1,0 +1,13 @@
+STOCK PORTFOLIO
+----------------------------------
+Stock : AAPL
+Price : 180
+Quantity : 5
+Investment : 900
+----------------------------------
+Stock : TSLA
+Price : 250
+Quantity : 3
+Investment : 750
+----------------------------------
+Total Investment : 1650
